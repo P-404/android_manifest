@@ -17,6 +17,10 @@
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
 
+  <!-- Bootable -->
+  <remove-project name="platform/bootable/recovery" />
+  <project path="bootable/recovery" name="android_bootable_recovery" remote="p404" />
+
   <!-- Device -->
   <project path="device/404/sepolicy" name="android_device_404_sepolicy" remote="p404" />
 
