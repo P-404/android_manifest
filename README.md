@@ -11,6 +11,12 @@ repo init -u https://github.com/P-404/android_manifest -b cnb
 repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc --all)
 ```
 
+CLO projects are synced shallow. To pick commits into one, unshallow it first:
+
+```bash
+git -C <path> fetch --unshallow
+```
+
 ## Device trees
 
 ```make
