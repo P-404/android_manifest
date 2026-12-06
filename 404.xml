@@ -72,6 +72,12 @@
 
   <!-- External -->
   <project path="external/json-c" name="android_external_json-c" remote="p404" />
+  <remove-project name="platform/external/e2fsprogs" />
+  <project path="external/e2fsprogs" name="android_external_e2fsprogs" remote="p404" />
+  <remove-project name="platform/external/gptfdisk" />
+  <project path="external/gptfdisk" name="android_external_gptfdisk" remote="p404" />
+  <remove-project name="platform/external/mksh" />
+  <project path="external/mksh" name="android_external_mksh" remote="p404" />
   <remove-project name="platform/external/tinycompress" />
   <project path="external/tinycompress" name="android_external_tinycompress" remote="p404" />
 
@@ -96,6 +102,8 @@
   <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" remote="p404" />
 
   <!-- System -->
+  <remove-project name="platform/system/core" />
+  <project path="system/core" name="android_system_core" remote="p404" />
   <remove-project name="platform/system/vold" />
   <project path="system/vold" name="android_system_vold" remote="p404" />
 
