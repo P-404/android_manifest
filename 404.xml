@@ -72,6 +72,8 @@
   <project path="external/tinycompress" name="android_external_tinycompress" remote="p404" />
 
   <!-- Frameworks -->
+  <remove-project name="platform/frameworks/base" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="p404" />
   <remove-project name="platform/frameworks/native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="p404" />
 
