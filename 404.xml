@@ -68,6 +68,12 @@
 
   <!-- External -->
   <project path="external/json-c" name="android_external_json-c" remote="p404" />
+  <remove-project name="platform/external/tinycompress" />
+  <project path="external/tinycompress" name="android_external_tinycompress" remote="p404" />
+
+  <!-- Frameworks -->
+  <remove-project name="platform/frameworks/native" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="p404" />
 
   <!-- Hardware -->
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="p404" />
@@ -76,6 +82,10 @@
   <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" remote="p404" />
   <remove-project name="platform/hardware/qcom/wlan" />
   <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" remote="p404" />
+
+  <!-- System -->
+  <remove-project name="platform/system/vold" />
+  <project path="system/vold" name="android_system_vold" remote="p404" />
 
   <!-- Tools -->
   <project path="prebuilts/extract-tools" name="android_prebuilts_extract-tools" remote="p404" />
