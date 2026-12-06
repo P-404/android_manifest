@@ -78,6 +78,12 @@
   <project path="frameworks/native" name="android_frameworks_native" remote="p404" />
 
   <!-- Hardware -->
+  <project path="hardware/qcom-caf/sm8650/audio/agm" name="android_vendor_qcom_opensource_agm" remote="p404" revision="cnb-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="p404" revision="cnb-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="p404" revision="cnb-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/primary-hal" name="android_hardware_qcom_audio" remote="p404" revision="cnb-8650" />
+  <project path="hardware/qcom-caf/sm8650/display" name="android_hardware_qcom_display" remote="p404" revision="cnb-8650" />
+  <project path="hardware/qcom-caf/sm8650/media" name="android_hardware_qcom_media" remote="p404" revision="cnb-8650" />
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="p404" />
   <project path="hardware/404/interfaces" name="android_hardware_404_interfaces" remote="p404" />
   <remove-project name="platform/hardware/nxp/nfc" />
