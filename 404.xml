@@ -104,6 +104,8 @@
   <!-- System -->
   <remove-project name="platform/system/core" />
   <project path="system/core" name="android_system_core" remote="p404" />
+  <remove-project name="platform/system/sepolicy" />
+  <project path="system/sepolicy" name="android_system_sepolicy" remote="p404" />
   <remove-project name="platform/system/vold" />
   <project path="system/vold" name="android_system_vold" remote="p404" />
 
