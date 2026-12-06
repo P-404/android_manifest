@@ -1,0 +1,13 @@
+<manifest>
+    <project remote="clo-la" name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" revision="769a67eae592d0ff09c52d80c4eb80f3f547df13" upstream="refs/heads/wlan-aosp.lnx.16.0.r1-rel" />
+    <project remote="clo-la" name="platform/system/qcom" path="vendor/qcom/opensource/softap" revision="af6c12786bd66fb2d4f205d223085b7179020692" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r75-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/fw-api" path="vendor/qcom/opensource/wlan/fw-api" revision="94dd04008819dedd91561848b20661a9ed6b8ee1" upstream="refs/heads/wlan-api.lnx.1.0.r263-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/platform" path="vendor/qcom/opensource/wlan/platform" revision="2a3eaaee9851de11fbce570ce3b40b3b062d2327" upstream="refs/heads/wlan-platform.lnx.2.0.r8-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qca-wifi-host-cmn" path="vendor/qcom/opensource/wlan/qca-wifi-host-cmn" revision="76a485ff8e755d5f60ca99f8aa0ca55b874e3b75" upstream="refs/heads/wlan-cmn.driver.lnx.2.0.r170-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qcacld-3.0" path="vendor/qcom/opensource/wlan/qcacld-3.0" revision="61c6ded47e7c486816a07fe86cceb74ae822de12" upstream="refs/heads/wlan-cld3.driver.lnx.2.0.r172-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/utils/sigma-dut" path="vendor/qcom/opensource/wlan/utils/sigma-dut" revision="08ce954127783c5dbafa129103cda939c93a48bb" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r75-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/wlan-devicetree" path="vendor/qcom/opensource/wlan/wlan-devicetree" revision="b04fab39a07b84db89c42f48027661a8f08b0db5" upstream="refs/heads/wlan-platform.lnx.2.0.r8-rel" />
+    <project remote="clo-la" name="platform/vendor/qcom/wlan" path="device/qcom/wlan" revision="05f638de6e4092d51bd7f5f8362581614d2e1819" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r75-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/wlan_techpack.mk" src="wlan_techpack.mk" />
+    </project>
+</manifest>
