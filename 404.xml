@@ -127,6 +127,7 @@
   <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="p404" />
   <remove-project name="platform/packages/apps/Settings" />
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="p404" />
+  <project path="packages/apps/Covers" name="android_packages_apps_Covers" remote="p404" />
   <project path="packages/apps/ParanoidSense" name="android_packages_apps_ParanoidSense" remote="p404" />
   <project path="packages/apps/SystemUIClocks" name="android_packages_apps_SystemUIClocks" remote="p404" />
   <remove-project name="platform/packages/apps/ThemePicker" />
