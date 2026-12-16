@@ -138,6 +138,8 @@
   <!-- System -->
   <remove-project name="platform/system/core" />
   <project path="system/core" name="android_system_core" remote="404" />
+  <remove-project name="platform/system/fs/fs_mgr" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="404" />
   <remove-project name="platform/system/sepolicy" />
   <project path="system/sepolicy" name="android_system_sepolicy" remote="404" />
   <remove-project name="platform/system/security" />
