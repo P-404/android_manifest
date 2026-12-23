@@ -36,6 +36,7 @@
   <project path="vendor/404" name="android_vendor_404" remote="404" />
   <project path="vendor/overlays/404" name="android_vendor_overlays_404" remote="404" />
   <project path="vendor/preferences" name="android_vendor_preferences" remote="404" />
+  <project path="vendor/gms" name="android_vendor_gms" remote="codeberg" />
   <project path="vendor/gms_spoof" name="android_vendor_gms_spoof" remote="404" />
 
 

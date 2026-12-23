@@ -34,6 +34,10 @@
            fetch="https://github.com/P-404"
            revision="refs/heads/cnb" />
 
+  <remote  name="codeberg"
+           fetch="https://codeberg.org/P-404"
+           revision="refs/heads/cnb" />
+
   <include name="404.xml"/>
 
   <!-- Remove extraneous projects -->
