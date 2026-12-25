@@ -74,11 +74,11 @@
     <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8750/Android.mk" />
     <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8750/Android.bp" />
   </project>
-  <project path="device/qcom/sepolicy_vndr/sm8450" name="android_device_qcom_sepolicy_vndr" remote="404" revision="cnb-8450" />
-  <project path="device/qcom/sepolicy_vndr/sm8550" name="android_device_qcom_sepolicy_vndr" remote="404" revision="cnb-8550" />
-  <project path="device/qcom/sepolicy_vndr/sm8650" name="android_device_qcom_sepolicy_vndr" remote="404" revision="cnb-8650" />
-  <project path="device/qcom/sepolicy_vndr/sm8750" name="android_device_qcom_sepolicy_vndr" remote="404" revision="cnb-8750" />
-  <project path="device/qcom/sepolicy_vndr/legacy-um" name="android_device_qcom_sepolicy_vndr" remote="404" revision="cnb-legacy-um" />
+  <project path="device/qcom/sepolicy_vndr/sm8450" name="android_device_qcom_sepolicy_vndr" remote="404" revision="chi-8450" />
+  <project path="device/qcom/sepolicy_vndr/sm8550" name="android_device_qcom_sepolicy_vndr" remote="404" revision="chi-8550" />
+  <project path="device/qcom/sepolicy_vndr/sm8650" name="android_device_qcom_sepolicy_vndr" remote="404" revision="chi-8650" />
+  <project path="device/qcom/sepolicy_vndr/sm8750" name="android_device_qcom_sepolicy_vndr" remote="404" revision="chi-8750" />
+  <project path="device/qcom/sepolicy_vndr/legacy-um" name="android_device_qcom_sepolicy_vndr" remote="404" revision="chi-legacy-um" />
   <remove-project name="device/qcom/sepolicy"/>
   <project path="device/qcom/sepolicy" name="android_device_qcom_sepolicy" remote="404" />
 
@@ -110,12 +110,12 @@
   <project path="frameworks/native" name="android_frameworks_native" remote="404" />
 
   <!-- Hardware -->
-  <project path="hardware/qcom-caf/sm8650/audio/agm" name="android_vendor_qcom_opensource_agm" remote="404" revision="cnb-8650" />
-  <project path="hardware/qcom-caf/sm8650/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="404" revision="cnb-8650" />
-  <project path="hardware/qcom-caf/sm8650/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="404" revision="cnb-8650" />
-  <project path="hardware/qcom-caf/sm8650/audio/primary-hal" name="android_hardware_qcom_audio" remote="404" revision="cnb-8650" />
-  <project path="hardware/qcom-caf/sm8650/display" name="android_hardware_qcom_display" remote="404" revision="cnb-8650" />
-  <project path="hardware/qcom-caf/sm8650/media" name="android_hardware_qcom_media" remote="404" revision="cnb-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/agm" name="android_vendor_qcom_opensource_agm" remote="404" revision="chi-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="404" revision="chi-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="404" revision="chi-8650" />
+  <project path="hardware/qcom-caf/sm8650/audio/primary-hal" name="android_hardware_qcom_audio" remote="404" revision="chi-8650" />
+  <project path="hardware/qcom-caf/sm8650/display" name="android_hardware_qcom_display" remote="404" revision="chi-8650" />
+  <project path="hardware/qcom-caf/sm8650/media" name="android_hardware_qcom_media" remote="404" revision="chi-8650" />
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="404" />
   <project path="hardware/404/interfaces" name="android_hardware_404_interfaces" remote="404" />
   <remove-project name="platform/hardware/nxp/nfc" />
@@ -162,7 +162,7 @@
   <project path="vendor/qcom/opensource/healthd-ext" name="android_vendor_qcom_opensource_healthd-ext" remote="404" />
   <remove-project name="platform/vendor/qcom-opensource/data-ipa-cfg-mgr" />
   <project path="vendor/qcom/opensource/data-ipa-cfg-mgr" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="404" />
-  <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="404" revision="cnb-legacy" />
+  <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="404" revision="chi-legacy" />
   <remove-project name="platform/vendor/qcom-opensource/dataservices" />
   <project path="vendor/qcom/opensource/dataservices" name="android_vendor_qcom-opensource_dataservices" remote="404" />
   <remove-project name="platform/vendor/qcom-opensource/power" />

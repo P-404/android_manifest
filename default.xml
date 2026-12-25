@@ -32,7 +32,7 @@
   <!-- Project 404 -->
   <remote  name="404"
            fetch="https://github.com/P-404"
-           revision="refs/heads/cnb" />
+           revision="refs/heads/chi" />
 
   <remote  name="codeberg"
            fetch="https://codeberg.org/P-404"

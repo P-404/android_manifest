@@ -7,7 +7,7 @@ Error 404: Bugs not found!
 ## Getting source code
 
 ```bash
-repo init -u https://github.com/P-404/android_manifest -b cnb
+repo init -u https://github.com/P-404/android_manifest -b chi
 repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc --all)
 ```
 
